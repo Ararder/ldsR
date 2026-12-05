@@ -219,10 +219,10 @@ sumstats <- list(
           
 ldsc_rg(sumstat1, sumstats)
 #> ! 0 SNPs were removed when merging summary statistics
-#> ⠙ 1/3 ETA:  3s | Computing genetic correlations...
 #> ! 0 SNPs were removed when merging summary statistics
-#> ⠙ 1/3 ETA:  3s | Computing genetic correlations...  ! 0 SNPs were removed when merging summary statistics
-#> ⠙ 1/3 ETA:  3s | Computing genetic correlations...  
+#> ⠙ 2/3 ETA:  1s | Computing genetic correlations...
+#> ! 0 SNPs were removed when merging summary statistics
+#> ⠙ 2/3 ETA: 1s | Computing genetic correlations...
 #> # A tibble: 3 × 14
 #>   trait2    rg  rg_se h2_trait1 h2_trait_se h2_trait2 h2_trait2_se  gcov gcov_se
 #>    <int> <dbl>  <dbl>     <dbl>       <dbl>     <dbl>        <dbl> <dbl>   <dbl>

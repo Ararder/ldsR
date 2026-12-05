@@ -1,5 +1,9 @@
 # ldsR
 
+This package has now been rewritten in Rust with Gemini-Neon, and is now
+dramatically faster. I suggest to switch to the other package:
+<https://github.com/Ararder/ldsR2/>
+
 The core functions of the [ldsc python
 package](https://github.com/bulik/ldsc) such as estimating heritability,
 intercept, genetic correlations and partitioned heritability are
