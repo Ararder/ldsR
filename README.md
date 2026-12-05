@@ -1,6 +1,7 @@
 
 # ldsR
-
+This package has now been rewritten in Rust with Gemini-Neon, and is now dramatically faster. I suggest to switch to the other package:
+https://github.com/Ararder/ldsR2/
 <!-- badges: start -->
 <!-- badges: end -->
 
